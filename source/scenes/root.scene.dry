@@ -7,5 +7,7 @@ story. In shorter works it may just function as the first scene in the
 game, sending the player off into the tree of choices. If the root
 scene doesn't have any choices that it can display, the game is over.
 
+JOE TEST JOE TEST
+
 # Scenes with a top tag can be displayed here.
 - #top
