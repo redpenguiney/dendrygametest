@@ -1,13 +1,11 @@
 title: Root Scene
 new-page: true
 
-This is the root scene of "Dendry-starter-pack". The root scene is normally used
-as a hub: the choices allow you to go to different sections of your
-story. In shorter works it may just function as the first scene in the
-game, sending the player off into the tree of choices. If the root
-scene doesn't have any choices that it can display, the game is over.
+We drag ourselves onto the rocky riverbank.
+Feelings of anguish are universal and accompany the omnipresent aching from the cold water diluting our mass.
+At least we're alive.
 
-JOE TEST JOE TEST
+But the day had started off so well. How did things go so wrong? How can we move on from this?
 
 # Scenes with a top tag can be displayed here.
-- #top
+- #init_ideo
